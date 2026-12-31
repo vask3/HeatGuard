@@ -1,0 +1,16 @@
+﻿No.	Quantity	Comment	Designator	Footprint	Value	Manufacturer Part	Manufacturer	Supplier Part	Supplier	Category	JLCPCB Price	LCSC Price	LCSC Stock	Total Price
+1	1	3kHz	BUZZER1	BUZ-SMD_L9.6-W9.6-LS10.0-R	3kHz	FUET-9650B-3V	FUET(福声科技)	C391032	LCSC	Audio Products / Vibration Motors:Buzzers	0.5964			
+2	3	100nF	C1,C3,C4	C0603	100nF	CC0603KRX7R9BB104	YAGEO(国巨)	C14663	LCSC	Capacitors:Multilayer Ceramic Capacitors MLCC - SMD/SMT	0.0039			
+3	1	10uF	C2	C0805	10uF	C0805S106K025TDF	IHHEC(禾伸堂)	C2991909	LCSC	Capacitors:Multilayer Ceramic Capacitors MLCC - SMD/SMT	0.3292			
+4	1	KT-0603R	LED1	LED-SMD_L1.6-W0.8-R-RD_KT-0603R		KT-0603R	KENTO	C2286	LCSC	Optoelectronics:LED Indication - Discrete	0.0077			
+5	2	10kΩ	R1,R5	R0603	10kΩ	0603WAF1002T5E	UNI-ROYAL(厚声)	C25804	LCSC	Resistors:Chip Resistor - Surface Mount	0.0014			
+6	1	5.1kΩ	R2	R0603	5.1kΩ	RMC06035.1K1%N	Tyohm(幸亚电阻)	C269716	LCSC	Resistors:Chip Resistor - Surface Mount	0.0044			
+7	1	330Ω	R3	R0603	330Ω	RNCF0603DTE330R	SEI(Stackpole Electronics Inc.)	C2480805	LCSC	Resistors:Chip Resistor - Surface Mount	0.0413			
+8	1	5.1kΩ	R4	R0603	5.1kΩ	0603WAF5101T5E	UNI-ROYAL(厚声)	C23186	LCSC	Resistors:Chip Resistor - Surface Mount	0.0014			
+9	2	HX 3x4x2-2P-1.6N TACTILE SWITCH	SW1,SW2	KEY-SMD_L4.0-W3.0-LS4.9-1		HX 3x4x2-2P-1.6N TACTILE SWITCH	hanxia(韩下)	C49234124	LCSC	Switches:Tactile Switches	0.0254			
+10	1	2.4GHz	U1	WIFI-SMD_ESP32-WROOM-32E	2.4GHz	ESP32-WROOM-32E-N4	ESPRESSIF(乐鑫)	C701341	LCSC	IoT/Communication Modules:WiFi Modules	3.7632			
+11	1	BME280	U2	LGA-8_BME280_BL		BME280	Bosch(博世)	C92489	LCSC	Sensors:Temperature and Humidity Sensor	11.7123			
+12	1	AMS1117-3.3	U3	SOT-223-3_L6.5-W3.4-P2.30-LS7.0-BR		AMS1117-3.3	Advanced Monolithic Systems	C6186	LCSC	Power Management (PMIC):Voltage Regulators - Linear, Low Drop Out (LDO) Regulators	0.2016			
+13	1	CH340C	U4	SOP-16_L10.0-W3.9-P1.27-LS6.0-BL		CH340C	WCH(沁恒)	C84681	LCSC	Interface:USB Converters	0.5456			
+14	1	TYPE-C16PIN	USB2	USB-C-SMD_TYPE-C16PIN		TYPE-C16PIN	SHOU HAN(首韩)	C393939	LCSC	Connectors:USB Connectors	0.0692			
+15														0
