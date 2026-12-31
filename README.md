@@ -64,9 +64,9 @@ The default threshold is a placeholder and has not been validated. It will be se
 
 ```
 HeatGuard/
-├── hardware/     EasyEDA project files, schematic and BOM
-├── firmware/     ESP32 source code (planned)
-├── docs/         Documentation and photos (planned)
+├── production/     EasyEDA project files, schematic and BOM
+├── firmware/     ESP32 source code 
+├── photos/         Documentation and photos 
 └── README.md
 ```
 
